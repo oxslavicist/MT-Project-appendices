@@ -1,0 +1,103 @@
+***Results for the "identificatory"-type set from corpus syn2020***
+
+
+Number of occurrences of each category: 
+
+masc: 53
+
+masc_animate: 17
+
+masc_personal: 17
+
+masc_non-personal: 0
+
+masc_inanimate: 36
+
+masc_concrete: 5
+
+masc_non-concrete: 31
+
+fem: 41
+
+fem_animate: 3
+
+fem_personal: 2
+
+fem_non-personal: 1
+
+fem_inanimate: 38
+
+fem_concrete: 11
+
+fem_non-concrete: 27
+
+neut: 6
+
+neut_animate: 0
+
+neut_personal: 0
+
+neut_non-personal: 0
+
+neut_inanimate: 6
+
+neut_concrete: 1
+
+neut_non-concrete: 5
+
+neut_vnoun: 1
+
+
+
+
+
+********************************
+
+
+
+Lists of occurrences: 
+
+masc: []
+
+masc_animate: []
+
+masc_personal: ['muž', 'dlužník', 'prorok', 'Ježíšek', 'vrah', 'původce', 'původce', 'majitel', 'občan', 'účastník', 'účastník', 'autor', 'majitel', 'rektor', 'organizátor', 'akcionář', 'producent']
+
+masc_non-personal: []
+
+masc_inanimate: []
+
+masc_concrete: ['klíč', 'symbol', 'rys', 'chrám', 'kámen']
+
+masc_non-concrete: ['předmět', 'účel', 'sen', 'důvod', 'zvyk', 'smysl', 'konglomerát', 'střed', 'úkol', 'název', 'smysl', 'zdroj', 'předmět', 'důsledek', 'cíl', 'výsledek', 'smysl', 'zlomek', 'výsledek', 'smysl', 'cíl', 'námět', 'důkaz', 'styl', 'předmět', 'cíl', 'doklad', 'odraz', 'předmět', 'výsledek', 'produkt']
+
+fem: []
+
+fem_animate: ['žena', 'bytost', 'osoba']
+
+fem_personal: ['žena', 'osoba']
+
+fem_non-personal: ['bytost']
+
+fem_inanimate: ['koruna', 'součást', 'příčina', 'součást', 'věc', 'součást', 'ingredience', 'naplavenina', 'příčina', 'projekce', 'příčina', 'součást', 'příčina', 'součást', 'součást', 'součást', 'odpověď', 'opora', 'součást', 'součást', 'součást', 'příčina', 'součást', 'součást', 'zplodina', 'součást', 'součást', 'skupina', 'součást', 'součást', 'práce', 'památka', 'součást', 'strana', 'informace', 'hrozba', 'replika', 'součást']
+
+fem_concrete: ['koruna', 'věc', 'ingredience', 'naplavenina', 'projekce', 'odpověď', 'opora', 'zplodina', 'památka', 'strana', 'replika']
+
+fem_non-concrete: ['součást', 'příčina', 'součást', 'součást', 'příčina', 'příčina', 'součást', 'příčina', 'součást', 'součást', 'součást', 'součást', 'součást', 'součást', 'příčina', 'součást', 'součást', 'součást', 'součást', 'skupina', 'součást', 'součást', 'práce', 'součást', 'informace', 'součást', 'hrozba']
+
+neut: []
+
+neut_animate: []
+
+neut_personal: []
+
+neut_non-personal: []
+
+neut_inanimate: ['naplnění', 'svědectví', 'jádro', 'tajemství', 'téma', 'téma']
+
+neut_concrete: ['naplnění']
+
+neut_non-concrete: ['svědectví', 'jádro', 'tajemství', 'téma', 'téma']
+
+neut_vnoun: []
+

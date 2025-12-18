@@ -1,0 +1,103 @@
+***Results for the "identificatory instrumental"-type set from corpus syn2015***
+
+
+Number of occurrences of each category: 
+
+masc: 52
+
+masc_animate: 22
+
+masc_personal: 22
+
+masc_non-personal: 0
+
+masc_inanimate: 30
+
+masc_concrete: 8
+
+masc_non-concrete: 22
+
+fem: 37
+
+fem_animate: 2
+
+fem_personal: 2
+
+fem_non-personal: 0
+
+fem_inanimate: 35
+
+fem_concrete: 13
+
+fem_non-concrete: 22
+
+neut: 11
+
+neut_animate: 2
+
+neut_personal: 2
+
+neut_non-personal: 0
+
+neut_inanimate: 9
+
+neut_concrete: 2
+
+neut_non-concrete: 7
+
+neut_vnoun: 1
+
+
+
+
+
+********************************
+
+
+
+Lists of occurrences: 
+
+masc: []
+
+masc_animate: []
+
+masc_personal: ['účastník', 'přítel', 'tyran', 'zástupce', 'organizátor', 'výrobce', 'miláček', 'člen', 'lídr', 'ministr', 'člen', 'původce', 'uživatel', 'člen', 'rival', 'syn', 'sprejer', 'pokrytec', 'odborník', 'mistr', 'nositel', 'majitel']
+
+masc_non-personal: []
+
+masc_inanimate: []
+
+masc_concrete: ['klenot', 'horizont', 'pilíř', 'lék', 'chléb', 'dokument', 'projev', 'výraz']
+
+masc_non-concrete: ['protiklad', 'úspěch', 'základ', 'výsledek', 'předpoklad', 'předmět', 'důvod', 'produkt', 'zdroj', 'příklad', 'skandál', 'znak', 'impulz', 'zdroj', 'předpoklad', 'zdroj', 'základ', 'předmět', 'důvod', 'základ', 'výsledek', 'předmět']
+
+fem: []
+
+fem_animate: ['Barda', 'osoba']
+
+fem_personal: ['Barda', 'osoba']
+
+fem_non-personal: []
+
+fem_inanimate: ['součást', 'orbita', 'součást', 'realita', 'perzifláž', 'součást', 'óda', 'součást', 'podstata', 'věc', 'dohoda', 'potrava', 'součást', 'součást', 'součást', 'součást', 'podstata', 'budova', 'součást', 'složka', 'ukázka', 'listina', 'součást', 'výjimka', 'značka', 'příčina', 'sleva', 'plodina', 'bomba', 'součást', 'podstata', 'příčina', 'známka', 'páteř', 'půda']
+
+fem_concrete: ['orbita', 'óda', 'věc', 'potrava', 'budova', 'složka', 'ukázka', 'listina', 'značka', 'plodina', 'bomba', 'páteř', 'půda']
+
+fem_non-concrete: ['součást', 'součást', 'realita', 'perzifláž', 'součást', 'součást', 'podstata', 'dohoda', 'součást', 'součást', 'součást', 'součást', 'podstata', 'součást', 'součást', 'výjimka', 'příčina', 'sleva', 'součást', 'podstata', 'příčina', 'známka']
+
+neut: []
+
+neut_animate: ['dítě', 'dítě']
+
+neut_personal: ['dítě', 'dítě']
+
+neut_non-personal: []
+
+neut_inanimate: ['centrum', 'centrum', 'paradigma', 'místo', 'téma', 'centrum', 'jádro', 'opakování', 'slovo']
+
+neut_concrete: ['centrum', 'místo']
+
+neut_non-concrete: ['centrum', 'paradigma', 'téma', 'centrum', 'jádro', 'opakování', 'slovo']
+
+neut_vnoun: []
+

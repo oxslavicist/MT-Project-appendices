@@ -1,0 +1,103 @@
+***Results for the "zero-copula"-type set from corpus syn2020***
+
+
+Number of occurrences of each category: 
+
+masc: 37
+
+masc_animate: 13
+
+masc_personal: 9
+
+masc_non-personal: 4
+
+masc_inanimate: 24
+
+masc_concrete: 15
+
+masc_non-concrete: 9
+
+fem: 44
+
+fem_animate: 11
+
+fem_personal: 6
+
+fem_non-personal: 5
+
+fem_inanimate: 33
+
+fem_concrete: 22
+
+fem_non-concrete: 11
+
+neut: 3
+
+neut_animate: 2
+
+neut_personal: 0
+
+neut_non-personal: 2
+
+neut_inanimate: 1
+
+neut_concrete: 1
+
+neut_non-concrete: 0
+
+neut_vnoun: 1
+
+
+
+
+
+********************************
+
+
+
+Lists of occurrences: 
+
+masc: []
+
+masc_animate: []
+
+masc_personal: ['erik', 'rozhodce', 'pitomek', 'pasažér', 'kluk', 'doktor', 'Němec', 'kluk', 'hajzl']
+
+masc_non-personal: ['netvor', 'kocourek', 'pes', 'pes']
+
+masc_inanimate: []
+
+masc_concrete: ['vítr', 'kobereček', 'počítač', 'nerv', 'nerv', 'mraz', 'testosteron', 'ocet', 'hadr', 'kouř', 'podpatek', 'kostým', 'lék', 'adrenalin', 'vzduch']
+
+masc_non-concrete: ['gang', 'posun', 'slib', 'strach', 'způsob', 'revmatismus', 'sen', 'sen', 'název']
+
+fem: []
+
+fem_animate: ['Coral','dítě', 'panna', 'básnířka', 'potvora', 'špionka', 'bestie', 'koza', 'kráva', 'ženská', 'koza', 'Coral']
+
+fem_personal: ['dítě', 'panna', 'básnířka', 'špionka', 'ženská']
+
+fem_non-personal: ['potvora', 'bestie', 'koza', 'kráva', 'koza']
+
+fem_inanimate: ['noc', 'nutnost', 'cukrovka', 'hra', 'tyč', 'záře', 'večeře', 'cesta', 'oko', 'vodka', 'invaze', 'obava', 'práška', 'jídelna', 'služba', 'vodka', 'Vánoce', 'injekce', 'sekačka', 'řeč', 'bouřka', 'sedačka', 'kniha', 'vůně', 'televize', 'soutěž', 'práce', 'policie', 'gáza', 'droga', 'whisky', 'muchomůrka', 'droga']
+
+fem_concrete: ['cukrovka', 'tyč', 'záře', 'večeře', 'oko', 'vodka', 'invaze', 'práška', 'jídelna', 'vodka', 'injekce', 'sekačka', 'bouřka', 'sedačka', 'kniha', 'vůně', 'televize', 'gáza', 'droga', 'whisky', 'muchomůrka', 'droga']
+
+fem_non-concrete: ['noc', 'nutnost', 'hra', 'cesta', 'obava', 'služba', 'Vánoce', 'řeč', 'soutěž', 'práce', 'policie']
+
+neut: []
+
+neut_animate: ['zvíře', 'koťata']
+
+neut_personal: []
+
+neut_non-personal: ['zvíře', 'koťata']
+
+neut_inanimate: ['rozrušení']
+
+neut_concrete: ['rozrušení']
+
+neut_non-concrete: []
+
+neut_vnoun: []
+

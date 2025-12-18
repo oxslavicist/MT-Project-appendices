@@ -1,0 +1,54 @@
+Number of occurrences of each category: 
+masc: 32
+masc_animate: 3
+masc_personal: 1
+masc_non-personal: 2
+masc_inanimate: 29
+masc_concrete: 4
+masc_non-concrete: 25
+fem: 40
+fem_animate: 0
+fem_personal: 0
+fem_non-personal: 0
+fem_inanimate: 40
+fem_concrete: 12
+fem_non-concrete: 28
+neut: 28
+neut_animate: 0
+neut_personal: 0
+neut_non-personal: 0
+neut_inanimate: 28
+neut_concrete: 20
+neut_non-concrete: 8
+neut_vnoun: 6
+
+
+
+
+********************************
+
+
+
+Lists of occurrences: 
+masc: []
+masc_animate: []
+masc_personal: ['Benn']
+masc_non-personal: ['čert', 'čert']
+masc_inanimate: []
+masc_concrete: ['počítač', 'úhel', 'vzduch', 'prášek']
+masc_non-concrete: ['věk', 'věk', 'typ', 'stres', 'temperament', 'věk', 'nedostatek', 'věk', 'věk', 'nedostatek', 'věk', 'model', 'stud', 'věk', 'nedostatek', 'stres', 'nedostatek', 'strach', 'stud', 'věk', 'věk', 'sex', 'tlak', 'nedostatek', 'věk']
+fem: []
+fem_animate: []
+fem_personal: []
+fem_non-personal: []
+fem_inanimate: ['strava', 'nejistota', 'změna', 'stovka', 'pýcha', 'masáž', 'zásluha', 'zásluha', 'síla', 'zásluha', 'víra', 'energie', 'nevěra', 'rovinatost', 'komplikace', 'zima', 'příprava', 'inteligence', 'zásluha', 'přehlídka', 'deka', 'rakovina', 'nečistota', 'rukavice', 'viditelnost', 'zima', 'únava', 'horečka', 'linka', 'vyprahlost', 'pokora', 'přemíra', 'moč', 'síla', 'choroba', 'zásluha', 'shoda', 'únava', 'náhoda', 'nešikovnost']
+fem_concrete: ['strava', 'masáž', 'energie', 'zima', 'deka', 'rakovina', 'rukavice', 'zima', 'horečka', 'linka', 'moč', 'choroba']
+fem_non-concrete: ['nejistota', 'změna', 'stovka', 'pýcha', 'zásluha', 'zásluha', 'zásluha', 'síla', 'zásluha', 'víra', 'nevěra', 'rovinatost', 'komplikace', 'příprava', 'inteligence', 'zásluha', 'přehlídka', 'nečistota', 'viditelnost', 'únava', 'vyprahlost', 'pokora', 'přemíra', 'síla', 'zásluha', 'shoda', 'únava', 'náhoda', 'nešikovnost']
+neut: []
+neut_animate: []
+neut_personal: []
+neut_non-personal: []
+neut_inanimate: ['mléko', 'jídlo', 'vyčerpání', 'oko', 'počasí', 'kluziště', 'slunce', 'slunce', 'vlhko', 'napětí', 'počasí', 'počasí', 'prostředí', 'dílo', 'dílo', 'oblečení', 'pochopení', 'řízení', 'klima', 'počasí', 'oteplování', 'kojení', 'světlo', 'stáří', 'jaro', 'sucho', 'jídlo', 'sebevědomí']
+neut_concrete: ['mléko', 'jídlo', 'oko', 'počasí', 'kluziště', 'slunce', 'slunce', 'vlhko', 'počasí', 'počasí', 'prostředí', 'oblečení', 'řízení', 'klima', 'počasí', 'oteplování', 'kojení', 'světlo', 'sucho', 'jídlo']
+neut_non-concrete: ['vyčerpání', 'napětí', 'dílo', 'dílo', 'pochopení', 'stáří', 'jaro', 'sebevědomí']
+neut_vnoun: []

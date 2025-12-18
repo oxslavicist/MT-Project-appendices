@@ -1,0 +1,100 @@
+Number of occurrences of each category: 
+
+masc: 12
+
+masc_animate: 9
+
+masc_personal: 9
+
+masc_non-personal: 0
+
+masc_inanimate: 3
+
+masc_concrete: 1
+
+masc_non-concrete: 2
+
+fem: 4
+
+fem_animate: 3
+
+fem_personal: 3
+
+fem_non-personal: 0
+
+fem_inanimate: 1
+
+fem_concrete: 0
+
+fem_non-concrete: 1
+
+neut: 0
+
+neut_animate: 0
+
+neut_personal: 0
+
+neut_non-personal: 0
+
+neut_inanimate: 0
+
+neut_concrete: 0
+
+neut_non-concrete: 0
+
+neut_vnoun: 0
+
+
+
+
+
+********************************
+
+
+
+Lists of occurrences: 
+
+masc: []
+
+masc_animate: []
+
+masc_personal: ['autor', 'ředitel', 'prezident', 'vůdce', 'člen', 'člen', 'ředitel', 'optik', 'farář']
+
+masc_non-personal: []
+
+masc_inanimate: []
+
+masc_concrete: ['Nikon']
+
+masc_non-concrete: ['důkaz', 'stát']
+
+fem: []
+
+fem_animate: ['podnikatelka', 'doktorka', 'uklízečka']
+
+fem_personal: ['podnikatelka', 'doktorka', 'uklízečka']
+
+fem_non-personal: []
+
+fem_inanimate: ['součást']
+
+fem_concrete: []
+
+fem_non-concrete: ['součást']
+
+neut: []
+
+neut_animate: []
+
+neut_personal: []
+
+neut_non-personal: []
+
+neut_inanimate: []
+
+neut_concrete: []
+
+neut_non-concrete: []
+
+neut_vnoun: []
+

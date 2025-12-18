@@ -1,0 +1,103 @@
+***Results for the "zero-copula"-type set from corpus syn2015***
+
+
+Number of occurrences of each category: 
+
+masc: 44
+
+masc_animate: 14
+
+masc_personal: 13
+
+masc_non-personal: 1
+
+masc_inanimate: 30
+
+masc_concrete: 22
+
+masc_non-concrete: 8
+
+fem: 52
+
+fem_animate: 13
+
+fem_personal: 9
+
+fem_non-personal: 4
+
+fem_inanimate: 39
+
+fem_concrete: 27
+
+fem_non-concrete: 12
+
+neut: 1
+
+neut_animate: 0
+
+neut_personal: 0
+
+neut_non-personal: 0
+
+neut_inanimate: 1
+
+neut_concrete: 1
+
+neut_non-concrete: 0
+
+neut_vnoun: 0
+
+
+
+
+
+********************************
+
+
+
+Lists of occurrences: 
+
+masc: []
+
+masc_animate: []
+
+masc_personal: ['chlap', 'Frederick', 'osvětlovač', 'detektiv', 'Kurt', 'doktor', 'doktor', 'doktor', 'hoch', 'řidič', 'tělocvikář', 'manažer', 'dirigent']
+
+masc_non-personal: ['červ']
+
+masc_inanimate: []
+
+masc_concrete: ['ledovec', 'stín', 'kufr', 'šampon', 'granát', 'vítr', 'lék', 'kouř', 'drink', 'deník', 'prášek', 'déšť', 'koňak', 'alkohol', 'chlast', 'chlast', 'chlór', 'chlór', 'chlór', 'chlór', 'sex', 'plot']
+
+masc_non-concrete: ['kompliment', 'tón', 'sen', 'šok', 'měsíc', 'faktor', 'přechod', 'rozvoj']
+
+fem: []
+
+fem_animate: ['včela', 'Luž', 'Leibovitzová', 'kočka', 'holka', 'paní', 'ženská', 'kočka', 'bestie', 'dívka', 'dítě', 'žena', 'sestra']
+
+fem_personal: ['Luž', 'Leibovitzová', 'holka', 'paní', 'ženská', 'dívka', 'dítě', 'žena', 'sestra']
+
+fem_non-personal: ['včela', 'kočka', 'kočka', 'bestie']
+
+fem_inanimate: ['sukně', 'zima', 'chodba', 'čokoláda', 'dodávka', 'mapa', 'oko', 'marmeláda', 'kamera', 'válka', 'zahrada', 'válka', 'televize', 'slivovice', 'krev', 'obtíž', 'noha', 'noviny', 'vzpomínka', 'lahev', 'podlaha', 'válka', 'magie', 'válka', 'ústřice', 'košilka', 'lorněta', 'technologie', 'pečeť', 'lahvička', 'lahvička', 'nezkušenost', 'změna', 'penalta', 'zbraň', 'bota', 'úzkost', 'nejistota', 'dutina']
+
+fem_concrete: ['sukně', 'zima', 'chodba', 'čokoláda', 'dodávka', 'mapa', 'oko', 'marmeláda', 'kamera', 'zahrada', 'televize', 'slivovice', 'krev', 'noha', 'noviny', 'lahev', 'podlaha', 'ústřice', 'košilka', 'lorněta', 'technologie', 'pečeť', 'lahvička', 'lahvička', 'zbraň', 'bota', 'dutina']
+
+fem_non-concrete: ['válka', 'válka', 'obtíž', 'vzpomínka', 'válka', 'magie', 'válka', 'nezkušenost', 'změna', 'penalta', 'úzkost', 'nejistota']
+
+neut: []
+
+neut_animate: []
+
+neut_personal: []
+
+neut_non-personal: []
+
+neut_inanimate: ['maso']
+
+neut_concrete: ['maso']
+
+neut_non-concrete: []
+
+neut_vnoun: []
+

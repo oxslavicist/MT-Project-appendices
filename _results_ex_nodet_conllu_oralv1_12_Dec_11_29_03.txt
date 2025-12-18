@@ -1,0 +1,100 @@
+Number of occurrences of each category: 
+
+masc: 7
+
+masc_animate: 0
+
+masc_personal: 0
+
+masc_non-personal: 0
+
+masc_inanimate: 7
+
+masc_concrete: 3
+
+masc_non-concrete: 4
+
+fem: 14
+
+fem_animate: 0
+
+fem_personal: 0
+
+fem_non-personal: 0
+
+fem_inanimate: 14
+
+fem_concrete: 4
+
+fem_non-concrete: 10
+
+neut: 1
+
+neut_animate: 0
+
+neut_personal: 0
+
+neut_non-personal: 0
+
+neut_inanimate: 1
+
+neut_concrete: 1
+
+neut_non-concrete: 0
+
+neut_vnoun: 0
+
+
+
+
+
+********************************
+
+
+
+Lists of occurrences: 
+
+masc: []
+
+masc_animate: []
+
+masc_personal: []
+
+masc_non-personal: []
+
+masc_inanimate: []
+
+masc_concrete: ['květ', 'vzduch', 'peníze']
+
+masc_non-concrete: ['věk', 'tlak', 'věk', 'věk']
+
+fem: []
+
+fem_animate: []
+
+fem_personal: []
+
+fem_non-personal: []
+
+fem_inanimate: ['hlasivka', 'rýma', 'výchova', 'výchova', 'povaha', 'držka', 'povaha', 'shoda', 'výchova', 'alergie', 'velikost', 'povaha', 'povaha', 'rychlost']
+
+fem_concrete: ['hlasivka', 'rýma', 'držka', 'alergie']
+
+fem_non-concrete: ['výchova', 'výchova', 'povaha', 'povaha', 'shoda', 'výchova', 'velikost', 'povaha', 'povaha', 'rychlost']
+
+neut: []
+
+neut_animate: []
+
+neut_personal: []
+
+neut_non-personal: []
+
+neut_inanimate: ['jídlo']
+
+neut_concrete: ['jídlo']
+
+neut_non-concrete: []
+
+neut_vnoun: []
+

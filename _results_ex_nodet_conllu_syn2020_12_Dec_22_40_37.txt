@@ -1,0 +1,100 @@
+Number of occurrences of each category: 
+
+masc: 23
+
+masc_animate: 1
+
+masc_personal: 0
+
+masc_non-personal: 1
+
+masc_inanimate: 22
+
+masc_concrete: 4
+
+masc_non-concrete: 18
+
+fem: 56
+
+fem_animate: 2
+
+fem_personal: 1
+
+fem_non-personal: 1
+
+fem_inanimate: 54
+
+fem_concrete: 23
+
+fem_non-concrete: 31
+
+neut: 21
+
+neut_animate: 0
+
+neut_personal: 0
+
+neut_non-personal: 0
+
+neut_inanimate: 21
+
+neut_concrete: 14
+
+neut_non-concrete: 7
+
+neut_vnoun: 6
+
+
+
+
+
+********************************
+
+
+
+Lists of occurrences: 
+
+masc: []
+
+masc_animate: []
+
+masc_personal: []
+
+masc_non-personal: ['čert']
+
+masc_inanimate: []
+
+masc_concrete: ['chlast', 'prach', 'sex', 'tlumič']
+
+masc_non-concrete: ['komunismus', 'přístup', 'kraj', 'šok', 'nedostatek', 'zánik', 'nedostatek', 'stres', 'typ', 'věk', 'stud', 'nedostatek', 'věk', 'věk', 'věk', 'věk', 'věk', 'věk']
+
+fem: []
+
+fem_animate: ['muška', 'matka']
+
+fem_personal: ['matka']
+
+fem_non-personal: ['muška']
+
+fem_inanimate: ['rodina', 'výchova', 'mentalita', 'mlha', 'blízkost', 'láska', 'práce', 'nervozita', 'zima', 'zima', 'výchova', 'strava', 'povaha', 'hlasitost', 'rakovina', 'kyselina', 'povaha', 'ruka', 'zima', 'chuť', 'přítomnost', 'neznalost', 'výměna', 'strava', 'povaha', 'cukrovka', 'starost', 'sobota', 'marihuana', 'špína', 'zásluha', 'filozofie', 'ingredience', 'strava', 'kocovina', 'podprsenka', 'příbuznost', 'výchova', 'únava', 'únava', 'zima', 'popularita', 'přemíra', 'voda', 'nezaměstnanost', 'lenost', 'atraktivita', 'změna', 'entropie', 'osobnost', 'výchova', 'přemíra', 'hudba', 'konstrukce']
+
+fem_concrete: ['rodina', 'mlha', 'práce', 'zima', 'zima', 'strava', 'hlasitost', 'chuť', 'rakovina', 'kyselina', 'ruka', 'zima', 'strava', 'cukrovka', 'marihuana', 'špína', 'ingredience', 'strava', 'podprsenka', 'zima', 'voda', 'hudba', 'konstrukce']
+
+fem_non-concrete: ['výchova', 'mentalita', 'blízkost', 'láska', 'nervozita', 'výchova', 'povaha', 'povaha', 'přítomnost', 'neznalost', 'výměna', 'povaha', 'starost', 'sobota', 'zásluha', 'filozofie', 'kocovina', 'příbuznost', 'výchova', 'únava', 'únava', 'popularita', 'přemíra', 'nezaměstnanost', 'lenost', 'atraktivita', 'změna', 'entropie', 'osobnost', 'výchova', 'přemíra']
+
+neut: []
+
+neut_animate: []
+
+neut_personal: []
+
+neut_non-personal: []
+
+neut_inanimate: ['pouto', 'sluníčko', 'vyčerpání', 'počasí', 'vytipování', 'médium', 'rozčilení', 'počasí', 'počasí', 'selhání', 'vlhko', 'vyčerpání', 'stáří', 'jídlo', 'počasí', 'povolání', 'dílo', 'vedro', 'prostředí', 'světlo', 'stáří']
+
+neut_concrete: ['pouto', 'sluníčko', 'počasí', 'médium', 'počasí', 'počasí', 'selhání', 'vlhko', 'jídlo', 'počasí', 'dílo', 'vedro', 'prostředí', 'světlo']
+
+neut_non-concrete: ['vyčerpání', 'vytipování', 'rozčilení', 'vyčerpání', 'stáří', 'povolání', 'stáří']
+
+neut_vnoun: []
+
